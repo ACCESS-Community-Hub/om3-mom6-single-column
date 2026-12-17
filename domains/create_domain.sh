@@ -70,7 +70,7 @@ echo "Done"
 
 echo -n "Creating WOMBAT sFe forcing... "
 python3 /g/data/vk83/apps/om3-scripts/wombat_ic_generation/regrid_forcing.py \
-    --forcing-filename=/g/data/vk83/prerelease/configurations/inputs/access-om3/wombat/forcing/global.25km/2025.09.29/SFe_Hamiltonetal2020_monthly_clim.nc \
+    --forcing-filename=/g/data/vk83/configurations/inputs/access-om3/wombat/forcing/global.25km/2026.06.11/SFe_Hamiltonetal2020_monthly_clim.nc \
     --hgrid-filename=./horizontal_grid.nc \
     --output-filename=./SFe_Hamiltonetal2020_monthly_clim.nc \
     --homogenize &>/dev/null
@@ -78,7 +78,7 @@ echo "Done"
 
 echo -n "Creating CHL climatology for SW pen... "
 python3 /g/data/vk83/apps/om3-scripts/wombat_ic_generation/regrid_forcing.py \
-    --forcing-filename=/g/data/vk83/prerelease/configurations/inputs/access-om3/mom/chlorophyll/global.25km/2026.05.08/chl_globcolour_monthly_clim.nc \
+    --forcing-filename=/g/data/vk83/configurations/inputs/access-om3/mom/chlorophyll/global.25km/2026.06.11/chl_globcolour_monthly_clim.nc \
     --hgrid-filename=./horizontal_grid.nc \
     --output-filename=./chl_globcolour_monthly_clim.nc \
     --homogenize &>/dev/null
@@ -87,7 +87,7 @@ echo "Done"
 if $SRESTORE; then
     echo -n "Creating salt restoring climatology... "
     python3 /g/data/vk83/apps/om3-scripts/wombat_ic_generation/regrid_forcing.py \
-        --forcing-filename=/g/data/vk83/configurations/inputs/access-om3/mom/surface_salt_restoring/global.25km/2025.10.24/salt_sfc_restore.nc \
+        --forcing-filename=/g/data/vk83/configurations/inputs/access-om3/mom/surface_salt_restoring/global.25km/2026.06.12/salt_sfc_restore.nc \
         --hgrid-filename=./horizontal_grid.nc \
         --output-filename=./salt_restore.nc \
         --homogenize &>/dev/null
